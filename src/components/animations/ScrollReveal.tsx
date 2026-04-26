@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { ReactNode } from "react";
 
 interface ScrollRevealProps {
@@ -16,7 +16,7 @@ export default function ScrollReveal({
   delay = 0,
   width = "100%",
 }: ScrollRevealProps) {
-  const variants = {
+  const variants: Variants = {
     hidden: {
       opacity: 0,
       y: direction === "up" ? 40 : direction === "down" ? -40 : 0,
@@ -28,7 +28,7 @@ export default function ScrollReveal({
       x: 0,
       transition: {
         duration: 0.7,
-        ease: [0.25, 0.25, 0, 1],
+        ease: "easeOut",
         delay: delay,
       },
     },
