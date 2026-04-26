@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 
 html {
   scroll-behavior: smooth;
@@ -10,12 +10,12 @@ html {
 
 body {
   font-family: 'Inter', system-ui, sans-serif;
-  color: #1e293b;
-  background-color: #ffffff;
+  color: #e2e8f0;
+  background-color: #0f0d2e;
 }
 
 ::selection {
-  background-color: #3b82f6;
+  background-color: #f97066;
   color: #ffffff;
 }
 
@@ -29,15 +29,19 @@ body {
   }
 
   .section-title {
-    @apply text-3xl md:text-4xl font-bold text-slate-900 mb-4;
+    @apply text-3xl md:text-4xl font-bold text-white mb-4;
   }
 
   .section-subtitle {
-    @apply text-lg text-slate-500 mb-12 max-w-2xl;
+    @apply text-lg text-slate-400 mb-12 max-w-2xl;
   }
 
   .blue-gradient-text {
-    @apply bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-accent-coral to-accent-pink bg-clip-text text-transparent;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl;
   }
 }
 
@@ -48,6 +52,10 @@ body {
 
   .animate-slide-up {
     animation: slideUp 0.6s ease-out forwards;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
   }
 }
 
@@ -65,4 +73,9 @@ body {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
 }

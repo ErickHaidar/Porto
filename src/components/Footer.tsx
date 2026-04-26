@@ -2,13 +2,14 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-slate-100 bg-white">
+    <footer className="border-t border-white/5 bg-navy-950">
       <div className="section-container py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <a
           href="#beranda"
-          className="text-lg font-bold text-primary-600 tracking-tight"
+          className="text-lg font-bold tracking-tight"
         >
-          Erick<span className="text-slate-900">.</span>
+          <span className="text-accent-coral">Erick</span>
+          <span className="text-white">.</span>
         </a>
 
         <p className="text-sm text-slate-400">

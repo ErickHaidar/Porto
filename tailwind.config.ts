@@ -8,6 +8,26 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        navy: {
+          50: "#eef2ff",
+          100: "#e0e7ff",
+          200: "#c7d2fe",
+          300: "#a5b4fc",
+          400: "#818cf8",
+          500: "#6366f1",
+          600: "#4f46e5",
+          700: "#1e1b4b",
+          800: "#171439",
+          900: "#0f0d2e",
+          950: "#0a0920",
+        },
+        accent: {
+          coral: "#f97066",
+          pink: "#ec4899",
+          orange: "#f59e0b",
+          teal: "#14b8a6",
+          purple: "#a855f7",
+        },
         primary: {
           50: "#eff6ff",
           100: "#dbeafe",
