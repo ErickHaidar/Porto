@@ -25,7 +25,7 @@ export default function About() {
                   <h3 className="text-lg font-semibold text-white">Profil</h3>
                 </div>
                 <p className="text-slate-300 leading-relaxed">
-                  Mahasiswa aktif D3 Teknologi Informasi di Politeknik Elektronika
+                  Mahasiswa aktif D3 Teknik Informatika di Politeknik Elektronika
                   Negeri Surabaya (PENS) semester 4 dengan IPK 3.51/4.00. Memiliki
                   keahlian inti di bidang UI/UX Design menggunakan Figma, serta
                   pengalaman dalam pengembangan aplikasi mobile dari tahap desain
@@ -70,7 +70,7 @@ export default function About() {
                       2024 — Sekarang
                     </p>
                     <p className="font-semibold text-white mt-1">
-                      D3 Teknologi Informasi
+                      D3 Teknik Informatika
                     </p>
                     <p className="text-sm text-slate-400">
                       Politeknik Elektronika Negeri Surabaya
